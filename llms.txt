@@ -1,0 +1,19 @@
+# stream-participant-certificates-python
+
+> Generate completion certificates for livestream participants and deliver them in one batch.
+
+## What this repository proves
+
+User outcome: A typed certificate decision and two-call Infrai workflow for a creator storefront.
+Use case: stream certificate delivery
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: pdf.generate, pdf.job.get, email.batch.send
+Runnable entry points: see README.md
+Verification sources: `tests/test_certificate_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
